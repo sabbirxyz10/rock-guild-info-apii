@@ -263,7 +263,7 @@ class GuildService:
             "deputy_captain": deputy,
             "extra_fields": extra,
             "developer": {
-                "name": "@SABBIR_XYZ10",
-                "telegram": "https://t.me/dev_xyz1",
+                "name": "@ROCKDEVELOPERbot",
+                "telegram": "https://t.me/rocklikegroup",
             },
         }
